@@ -1,4 +1,4 @@
-## Hi, I'm Olle Pettersson Ihse 👋
+## Hi, I'm Olle Pettersson Ihse 
 
 MSc student in **Electric Power Engineering** at Chalmers University of Technology, Gothenburg. I work mainly on **power electronics**, **high-voltage engineering** and **electrical machines**: designing in simulation, then building and measuring in the lab.
 
