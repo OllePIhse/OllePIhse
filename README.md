@@ -23,3 +23,7 @@ MSc student in **Electric Power Engineering** at Chalmers University of Technolo
 
 ### Languages
 Swedish (native) · English (fluent)
+
+### Contacts
+Connect with me on [LinkedIn](linkedin.com/in/ollepihse/).
+Email: [ollepihse@gmail.com](mailto:ollepihse@gmail.com)
